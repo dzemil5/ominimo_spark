@@ -1,0 +1,15 @@
+services:
+  spark:
+    image: apache/spark:3.5.5
+    volumes:
+      - ./:/app
+    working_dir: /app
+    command:
+      - /opt/spark/bin/spark-submit
+      - src/main.py
+      - --input
+      - data/input/policies_20241229.json
+      - --output
+      - data/output
+      - --metadata
+      - config/policy_metadata.json

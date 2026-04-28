@@ -1,0 +1,6 @@
+{"policy_number":"12345","driver_age":45,"plate_number":""}
+{"policy_number":"67890","driver_age":25,"plate_number":"ABC-123"}
+{"policy_number":"54321","driver_age":30,"plate_number":"XYZ-789"}
+{"policy_number":"99999","driver_age":17,"plate_number":"INVALID!"}
+{"policy_number":"ABC","driver_age":35,"plate_number":"123-AB"}
+{"policy_number":"77777","driver_age":null,"plate_number":"DEF-456"}

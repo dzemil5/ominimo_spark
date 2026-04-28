@@ -1,0 +1,5 @@
+1. docker build -t airflow-spark . 
+2. docker compose run airflow-webserver airflow db init
+3. docker compose run airflow-webserver airflow users create   --username admin   --password admin   --firstname admin   --lastname admin   --role Admin   --email admin@example.com
+4. rename file docker-compose-airflow.yml to docker-compose.yml (rename current docker-compose.yml to something else)
+5. run ./run_local.sh

@@ -1,0 +1,4 @@
+{"driver_age":45,"plate_number":"","policy_number":"12345","ingestion_timestamp":"2026-04-28T18:00:16.495Z","validation_errors_json":"{\"plate_number_empty\":\"Vehicle registration number cannot be empty\",\"plate_number_format\":\"Invalid plate number format\"}"}
+{"driver_age":17,"plate_number":"INVALID!","policy_number":"99999","ingestion_timestamp":"2026-04-28T18:00:16.495Z","validation_errors_json":"{\"driver_age_range\":\"Driver age must be between 18 and 100\",\"plate_number_format\":\"Invalid plate number format\"}"}
+{"driver_age":35,"plate_number":"123-AB","policy_number":"ABC","ingestion_timestamp":"2026-04-28T18:00:16.495Z","validation_errors_json":"{\"policy_number_format\":\"Policy number must be 5-10 digits\"}"}
+{"plate_number":"DEF-456","policy_number":"77777","ingestion_timestamp":"2026-04-28T18:00:16.495Z","validation_errors_json":"{\"driver_age_null\":\"Driver age is required\"}"}

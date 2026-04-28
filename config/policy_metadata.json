@@ -1,0 +1,55 @@
+{
+  "dataset_name": "motor_insurance_policy",
+  "version": "1.0",
+  "fields": [
+    {
+      "name": "policy_number",
+      "type": "string",
+      "required": true,
+      "validations": [
+        {
+          "type": "not_empty",
+          "message": "Policy number cannot be empty"
+        },
+        {
+          "type": "regex",
+          "pattern": "^[0-9]{5,10}$",
+          "message": "Policy number must be 5-10 digits"
+        }
+      ]
+    },
+    {
+      "name": "driver_age",
+      "type": "integer",
+      "required": true,
+      "validations": [
+        {
+          "type": "not_null",
+          "message": "Driver age is required"
+        },
+        {
+          "type": "range",
+          "min": 18,
+          "max": 100,
+          "message": "Driver age must be between 18 and 100"
+        }
+      ]
+    },
+    {
+      "name": "plate_number",
+      "type": "string",
+      "required": true,
+      "validations": [
+        {
+          "type": "not_empty",
+          "message": "Vehicle registration number cannot be empty"
+        },
+        {
+          "type": "regex",
+          "pattern": "^[A-Z0-9-]{5,10}$",
+          "message": "Invalid plate number format"
+        }
+      ]
+    }
+  ]
+}
